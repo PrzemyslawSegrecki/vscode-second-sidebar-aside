@@ -1,0 +1,44 @@
+{
+   "name": "secondary-sidebar-aside",
+   "displayName": "Secondary Sidebar Aside",
+   "description": "Applies custom workbench CSS to reposition the VS Code secondary sidebar auxiliary bar.",
+   "version": "0.0.5",
+   "publisher": "local",
+   "engines": {
+      "vscode": "^1.85.0"
+   },
+   "categories": [
+      "Other"
+   ],
+   "files": [
+      "extension.js",
+      "README.md",
+      "package.json"
+   ],
+   "activationEvents": [
+      "onStartupFinished",
+      "onCommand:secondarySidebarAside.applyStyles",
+      "onCommand:secondarySidebarAside.removeStyles"
+   ],
+   "main": "./extension.js",
+   "contributes": {
+      "commands": [
+         {
+            "command": "secondarySidebarAside.applyStyles",
+            "title": "Secondary Sidebar Aside: Apply Custom CSS"
+         },
+         {
+            "command": "secondarySidebarAside.removeStyles",
+            "title": "Secondary Sidebar Aside: Remove Custom CSS"
+         }
+      ]
+   },
+   "scripts": {
+      "install-extension": "vsce package",
+      "package": "vsce package"
+   },
+   "devDependencies": {
+      "@types/vscode": "^1.85.0",
+      "@vscode/vsce": "^3.2.2"
+   }
+}

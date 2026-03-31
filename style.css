@@ -1,0 +1,70 @@
+.part.auxiliarybar.basepanel.right.pane-composite-part {
+   display: flex;
+   flex-direction: row-reverse;
+}
+
+.part.auxiliarybar.basepanel.right.pane-composite-part>.composite.has-composite-bar.title {
+   height: unset;
+   display: flex;
+   flex-direction: column;
+}
+
+.part.auxiliarybar.basepanel.right.pane-composite-part>.composite.has-composite-bar {
+   margin-top: 35px;
+}
+
+.part.auxiliarybar.basepanel.right.pane-composite-part>.content {
+   margin-top: 35px;
+}
+
+.part.auxiliarybar.basepanel.right.pane-composite-part>.composite.title.has-composite-bar>.composite-bar-container>.composite-bar>.monaco-action-bar>ul.actions-container {
+   flex-direction: column;
+}
+
+
+
+.part.auxiliarybar.basepanel.right.pane-composite-part>.composite.title.has-composite-bar>.composite-bar-container>.composite-bar>.monaco-action-bar>ul.actions-container>.action-item.icon {
+   height: unset;
+}
+
+.part.auxiliarybar.basepanel.right.pane-composite-part>.composite.title.has-composite-bar>.composite-bar-container>.composite-bar>.monaco-action-bar>ul.actions-container>.action-item.icon>a {
+   mask-size: 24px;
+   height: 48px;
+   width: 48px;
+   justify-content: center;
+   align-items: center;
+}
+
+.part.auxiliarybar.basepanel.right.pane-composite-part>.composite.title.has-composite-bar>.composite-bar-container>.composite-bar>.monaco-action-bar>ul.actions-container>.action-item.icon>a::before {
+   left: unset;
+   position: unset;
+   font-size: 24px;
+}
+
+.part.auxiliarybar.basepanel.right.pane-composite-part>.composite.title.has-composite-bar>.global-actions>.monaco-toolbar>.monaco-action-bar>.actions-container>.action-item.menu-entry>.action-label.codicon.codicon-panel-close {
+   display: none;
+}
+
+
+.part.auxiliarybar.basepanel.right.pane-composite-part>.composite.title.has-composite-bar>.title-label {
+   display: block;
+   position: absolute;
+   top: 0;
+   left: 0;
+}
+
+.part.auxiliarybar.basepanel.right.pane-composite-part>.composite.title.has-composite-bar>.title-actions {
+   position: absolute;
+   top: 0;
+   right: 50px;
+}
+
+.part.auxiliarybar.basepanel.right.pane-composite-part>.composite.title.has-composite-bar>.title-actions>.monaco-toolbar>.monaco-action-bar>.actions-container>.action-item>.action-label {
+   display: flex;
+}
+
+.part.auxiliarybar.basepanel.right.pane-composite-part>.composite.title.has-composite-bar>.global-actions {
+   position: absolute;
+   top: 6px;
+   right: 0;
+}
